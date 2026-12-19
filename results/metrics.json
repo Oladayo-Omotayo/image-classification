@@ -1,0 +1,144 @@
+{
+  "dataset": "CIFAR-10 (University of Toronto), official train/test split",
+  "archive_md5": "c58f30108f718f92721af3b95e74349a",
+  "config": {
+    "random_state": 42,
+    "train_pool_images": 12000,
+    "validation_images": 2000,
+    "test_images": 3000,
+    "features": "16x16x3 block-averaged colour pixels (768) -> StandardScaler -> PCA(128, whitened)",
+    "pca_explained_variance_ratio": 0.9569
+  },
+  "eda": {
+    "channel_means_rgb": [
+      124.69,
+      122.63,
+      113.57
+    ],
+    "channel_stds_rgb": [
+      63.17,
+      62.12,
+      66.77
+    ]
+  },
+  "validation_comparison": [
+    {
+      "model": "Logistic regression",
+      "val_accuracy": 0.3675,
+      "val_macro_f1": 0.3649,
+      "fit_seconds": 104.5
+    },
+    {
+      "model": "Random forest",
+      "val_accuracy": 0.4315,
+      "val_macro_f1": 0.4256,
+      "fit_seconds": 287.6
+    },
+    {
+      "model": "MLP (256)",
+      "val_accuracy": 0.4395,
+      "val_macro_f1": 0.4405,
+      "fit_seconds": 403.6
+    },
+    {
+      "model": "SVM (RBF)",
+      "val_accuracy": 0.491,
+      "val_macro_f1": 0.4906,
+      "fit_seconds": 226.8
+    }
+  ],
+  "best_model": "SVM (RBF)",
+  "best_model_refit_seconds": 405.7,
+  "test_accuracy": 0.4963,
+  "test_macro_f1": 0.4977,
+  "test_per_class": {
+    "airplane": {
+      "precision": 0.5836,
+      "recall": 0.57,
+      "f1": 0.5767,
+      "support": 300
+    },
+    "automobile": {
+      "precision": 0.5476,
+      "recall": 0.6333,
+      "f1": 0.5873,
+      "support": 300
+    },
+    "bird": {
+      "precision": 0.4083,
+      "recall": 0.3933,
+      "f1": 0.4007,
+      "support": 300
+    },
+    "cat": {
+      "precision": 0.3295,
+      "recall": 0.38,
+      "f1": 0.3529,
+      "support": 300
+    },
+    "deer": {
+      "precision": 0.4571,
+      "recall": 0.4267,
+      "f1": 0.4414,
+      "support": 300
+    },
+    "dog": {
+      "precision": 0.419,
+      "recall": 0.44,
+      "f1": 0.4293,
+      "support": 300
+    },
+    "frog": {
+      "precision": 0.6031,
+      "recall": 0.5167,
+      "f1": 0.5566,
+      "support": 300
+    },
+    "horse": {
+      "precision": 0.584,
+      "recall": 0.4867,
+      "f1": 0.5309,
+      "support": 300
+    },
+    "ship": {
+      "precision": 0.6204,
+      "recall": 0.5667,
+      "f1": 0.5923,
+      "support": 300
+    },
+    "truck": {
+      "precision": 0.4728,
+      "recall": 0.55,
+      "f1": 0.5085,
+      "support": 300
+    }
+  },
+  "top_confusions": [
+    {
+      "true": "dog",
+      "predicted": "cat",
+      "count": 62
+    },
+    {
+      "true": "cat",
+      "predicted": "dog",
+      "count": 62
+    },
+    {
+      "true": "truck",
+      "predicted": "automobile",
+      "count": 61
+    },
+    {
+      "true": "automobile",
+      "predicted": "truck",
+      "count": 49
+    },
+    {
+      "true": "deer",
+      "predicted": "bird",
+      "count": 46
+    }
+  ],
+  "total_runtime_seconds": 1619.4
+}

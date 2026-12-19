@@ -1,0 +1,21 @@
+# Dataset — downloaded by src/download_data.py, never committed
+data/
+*.tar.gz
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Model artefacts / run outputs (metrics.json in results/ is kept)
+*.pkl
+*.joblib
+*.pt
+*.pth
+outputs/
+mlruns/
+
+# Tooling
+.ipynb_checkpoints/
+.DS_Store

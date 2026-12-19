@@ -1,0 +1,10 @@
+# Azure ML CNN training environment (azure/train_cnn.py + submit_job.py).
+# Installed inside the Azure ML job environment — not needed for the local
+# scikit-learn pipeline in src/train.py.
+torch>=2.2
+torchvision>=0.17
+numpy>=1.26
+mlflow>=2.12
+azureml-mlflow>=1.55
+azure-ai-ml>=1.16
+azure-identity>=1.16

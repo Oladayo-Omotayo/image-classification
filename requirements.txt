@@ -1,0 +1,6 @@
+# Local classical-ML pipeline (src/train.py). No deep-learning framework needed.
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.4,<1.14
+matplotlib>=3.8
+seaborn>=0.13
